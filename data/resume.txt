@@ -1,0 +1,214 @@
+Vinodkumar Reddy Karri                                                                                                                               
+  Sr. Atlassian Developer/Admin/DevOps.                                         
+Phone: 702-496-8069
+Email: vkarri04@gmail.com
+Location: Phoenix, AZ
+		
+
+Analytical and organized Senior Jira Developer with 12 years of experience in designing cloud-centric solutions, maintaining business relationships, and Software Development Lifecycles. Excellent communicator with outstanding problem-solving abilities. Capable of collaborating with team members to meet deadlines.
+
+
+Areas of Expertise:
+
+Atlassian Admin/Developer                                                         Automations
+API                                                                                                             JQL
+Plugin Development				                          Performance Tuning                                                                  Customizations                                                                             Database Querying 
+DevOps                                                                                          Migrations and Upgrades
+
+
+
+Technical Skills:
+
+Programming Languages: JAVA, J2EE, Groovy, Python, Shell
+Web Technologies: HTML, CSS, JavaScript, jQuery, AJAX, XML, JSON, Node.js, Web Services, REST/SOAP
+Databases: Oracle, MS SQL, PL SQL/SQL Server, DB2, PostgreSQL, MySQL
+Project Management Tools: Atlassian (JIRA, JSM, Confluence, Stash, Fisheye, Portfolio), Rally, RTC, HipChat
+Business Intelligence & Collaboration Tools: Power BI, Power Apps, SharePoint
+
+
+Education:
+
+Masters in Business Administration, New England College, USA
+Bachelors of Technology in Computer Science, Jawaharlal Nehru Technological University, India.
+
+
+Professional Experience:
+
+Halvik Corp					
+Duration: Jan 2024 to Present		             
+Position: JIRA Analyst/Programmer
+
+	•	Designed and administered advanced Jira Service Management (JSM) Data Center workflows including custom request types, SLAs, automation rules, queues, and escalation paths to optimize ITSM and business service processes.
+	•	Developed complex Groovy scripts in ScriptRunner to automate bulk operations, enrich issue data, enforce custom validations, and extend JSM beyond native capabilities.
+	•	Integrated Jira Service Management with Power BI and Power Apps to enable real-time analytics dashboards and self-service business process apps, leveraging REST APIs, webhooks, and custom connectors.
+	•	Integrated Jira Service Management Data Center with Okta for automated user provisioning, SSO, and group-based access controls, enhancing security and reducing manual admin tasks.
+	•	Built interactive Power BI reports and dashboards directly connected to Jira Data Center, transforming raw ticket data into actionable insights for multiple request types.
+	•	Managed large-scale permission schemes, security settings, custom fields, and screen configurations across multiple projects, ensuring compliance and data integrity in a federated Data Center environment.
+	•	Implemented ScriptRunner-based automation for notifications, user onboarding/offboarding.
+	•	Led migrations and upgrades of Jira Service Management Data Center, including plugin compatibility testing (ScriptRunner), performance tuning, and disaster recovery planning.
+	•	Owned end-to-end technical delivery of all JSM customizations, integrations, and reporting solutions, collaborating with business and IT stakeholders to align with service delivery objectives.
+Environment: Jira Service Management Data Center, Power BI, Power Apps, Sharepoint, Windows Server, SQL Server, Groovy, REST API, ScriptRunner, Azure AD, MS Teams.
+
+Notable Apps/Add-ons: ScriptRunner, XRay, JMWE, Automation Suite, Configuration Manager for Jira.
+
+
+
+Blue Cross Blue Shield Of Massachusetts, REMOTE					
+Duration: Oct 2022 to Aug 2023		             
+Position: Sr. Atlassian Consultant
+Status: Contract
+
+	•	Configured advanced workflows, custom fields and screens, permission schemes, and other admin functions to optimize JIRA for scrum teams.
+	•	Developed custom scripts and add-ons using JIRA's API/SDK to create new ticket types, automations, and analytics dashboards.
+	•	Integrated JIRA with external tools like Jenkins, Selenium, and GitHub via REST APIs, webhooks, and BUILT custom apps and UI enhancements using React and Atlassian's JIRA modules.
+	•	Implemented JIRA Service Desk, knowledge base, and advanced SLAs which reduced ticket resolution time by 20%.
+	•	Owned technical design, development, testing, release, and maintenance of all JIRA customizations and integrations.
+	•	Architected CI/CD pipelines improving release frequency from monthly to weekly releases. 
+	•	Created Jenkins pipelines, AWS CloudFormation templates, and scripts to enable Infrastructure-as-Code.
+	•	Developed monitoring, logging, and alerting for improved incident response.
+
+
+Environment: Jira Cloud, Confluence Cloud, Bitbucket Cloud, Bamboo, Linux, MySQL, Groovy Script, Python, Ansible, Jenkins, JFrog, Git, AWS, EC2,  S3.
+Notable Plugins:  ScriptRunner, Delegated Project Creator, XRay, Zephyr, Draw.io, Capture, Structure, JMWE, JSU, Tempo, Configuration Manager for JIRA, Power Admin, Gaia for JIRA, Xporter, JQL Tricks
+
+
+
+IBM Watson Health/Merative, Cleveland,OH					
+Duration: Sep 2019 to Sep 2022			             
+Position: Sr. Consultant
+Status: Contract
+
+	•	Day-to-day management and administration of JIRA including developing and improving workflows, custom fields, dashboards, reports, security schemes and user management.
+	•	Serve as the primary user support for Jira, Confluence and Bitbucket and Promote adoption of best practices of Atlassian tools. 
+	•	Red Hat Enterprise Linux (RHEL) server administration to run JIRA and Confluence.
+	•	Managing PostgreSQL on multiple operating systems including Microsoft Windows, Linux (RHEL) and Kubernetes in OpenShift platform.
+	•	Acted as Subject Matter Expert in Atlassian to Atlassian Migrations, RTC to Atlassian Migration and Rally to Atlassian Migrations.
+	•	Involved in Discovery, Setup, Implementation, Training phases of Atlassian tools JIRA, JIRA Align, Confluence and Bitbucket
+	•	Helped teams to transition from Portfolio to JIRA Align to provide great visibility to customer.
+	•	Implemented and automated the workflow between JIRA Align and JIRA using the API and connectors. 
+	•	Delivered 100+ dashboards, 500+ filters, developed aggregated reports.
+	•	Resolved and troubleshooted Jira and Confluence issues independently, and fulfilled project and user requests within an ITIL framework.
+	•	Scheduled maintenance window and completed the performance tuning task on a monthly basis. 
+	•	Implemented the  integration between Jira and external management systems such as Salesforce, Slack and sync JIRA with distributed control systems like GIT and Bitbucket.
+	•	Experience with containerization and orchestration technologies like Kubernetes, Docker. 
+	•	Written Kubernetes YAML files for developers to manually deploy in the cluster.
+	•	Have written Jenkins File for Continuous Integration which pulls a Report Script of Python to monitor the services in the cluster.
+	•	Determined System Requirements for Application Nodes, Storage, Database and Load Balancer.
+	•	Created and managed a GIT repo that contains ansible for deploying Atlassian applications.
+	•	Developed scripts for JIRA and Confluence backups.
+	•	Consolidated User directories and add application to SSO self service.
+	•	Upgraded version of JIRA and Confluence.
+	•	Developed Groovy scripts to add Condition, Post Functions on the Workflow.
+	•	Bulk import of external data to JIRA using REST APIs.
+	•	Developed POC to run JIRA on Cloud Native infrastructure - based on Kubernetes.
+	•	Experience in working with JFROG Artifactory to deploy artifacts.
+	•	Using Jfrog mission control to manage our different Artifactory instances.
+	•	Using Jfrog Xray to scan all the deployed artifacts for any open source vulnerabilities and licensing issues.
+
+
+Environment: Jira 7.10, 7.13, 8.5, 8.20, Confluence 6.10, 6.13, 7.13.8, Bitbucket 5.16 6.x, Bamboo, Linux, MySQL, Groovy Script, Python, Ansible, Jenkins, JFrog, Git, IBM Cloud, Kubernetes.
+Migration of Projects: Migration from RTC to JIRA, Server to Data Center, Rally to JIRA, On-prem Server to Cloud Migrations.
+Notable Plugins:  ScriptRunner, Delegated Project Creator, XRay, Zephyr, Draw.io, Capture, Structure, JMWE, JSU, Tempo, Configuration Manager for JIRA, Power Admin, Gaia for JIRA, Xporter, JQL Tricks
+
+
+
+
+TDK Invensense, California, CA					
+Duration: Oct 2018 to August 2019		             
+Position: Software Engineer
+Status: Contract
+Responsibilities:
+
+	•	Interface with various teams within IT including Application Development, Enterprise Data Management, QA, Infrastructure, and Operations, ensuring production readiness.
+	•	Designing content management and data taxonomies.
+	•	Developing software team solutions on Atlassian tools especially JIRA, Confluence and Bitbucket.
+	•	Develop ITIL frameworks for IT service delivery, work with various IT teams including applications development teams, project management office (PMO) and others to define and implement consistent project or task management processes and reporting of activities.
+	•	Involved in Migration of JIRA Server to JIRA Cloud.
+	•	Involved in Migration of BugZilla issues to JIRA issues
+	•	Upgraded the Jira Server and Bitbucket server applications to latest version.
+	•	Developed a plugin to convert a CSV file read from generic url to a table in a Confluence page.
+	•	Integrated JIRA with Bitbucket and Github.
+	•	Developed workflows and automating the process through out the organization.
+	•	Upgrade Jira from Oracle to PostgreSQL environments.
+	•	Integrating Atlassian SAML, SAML2 SSO by Microsoft with Azure Directory(Azure AD).  
+	•	Creating Complex JIRA workflows, conditions, validators, post-functions, Creating Complex screens, Advanced Custom fields, Personalized JQL Filters, Agile-Scrum-Kanban Boards to constitute the business process.  
+	•	Responsible for supporting Project Administration, Agile Board Configuration and User Management.
+	•	Resolved issues as they arise with Atlassian applications• 
+	•	Created and managed JIRA templates and complex JIRA workflows including project workflows, screen schemes, permission scheme and notification schemes.
+	•	Develop and create training material for best practices of Atlassian Applications.
+	•	Installed Jira Behavior plugin, which simply defines how field behaves with the issue in the project.  
+	•	Worked on Add on such as Script Runner, Workflow Extensions, Better Excel plug-in for Jira, Tempo, Jira Capture,Jira Agile, Service desk, Portfolio and Zephyr, QA symphony.  
+	•	Worked on JIRA project configuration and customization using Issue Schemes, Workflow Schemes, Field Configuration Schemes, Screen Schemes, Permission Schemes, Notification Schemes.
+	•	Administered and managed Atlassian tool suites, (installation, deployment, configuration, migration, upgrade, patching, provisioning, server management etc.) .
+	•	Experience in using Build Automation tools and Continuous Integration concepts by using tools like Maven.  
+	•	Custom configurations with add-ons/plug-in's and even more customizations with JIRA code and REST API. 
+	•	Maintained add-ons updates, reporting on feature changes.  
+Environment: Jira 7.x and Cloud Confluence Cloud, Bitbucket 6.x, Bamboo, Windows, MS SQL, Groovy Script, Python
+Migration of Projects: Migration from Bugzilla to JIRA, Rally to JIRA.
+Notable Plugins:  ScriptRunner, NFeed, Delegated Project Creator, qTest, SAML SAML2 SSO, EazyBI, AIO Reports
+
+
+Scientific Games, Las Vegas, NV					
+Duration: Nov 2017 to Dec 2018			             
+Position:Sr. Jira Developer/Admin.
+Status: Contract
+Responsibilities:
+	•	Role of an Atlassian Systems Administrator adapting with Jira, Confluence and Jira Agile. 
+	•	Setup and configured MS SQL database, user roles and permissions as a prerequisite for the setup of Atlassian tools.
+	•	Installed Atlassian Tools (JIRA, Confluence, Service Desk) in Microsoft Windows environments with MS SQL database
+	•	Performed Atlassian Tools (JIRA, Confluence, Service Desk) upgrade in test and production environments by backing up database, home directory and installation directory as well as add-ons.
+	•	Also performed smoke tests for upgrade checks.
+	•	Actively involved and helped different teams to move to JIRA.
+	•	Comfortable with administration and user support of Atlassian Tools, add-ons and customization.
+	•	Design a data fix customized workflow in JIRA for Software Development project with various status and transition representing tasks that go through development and review process.
+	•	Configure the JIRA workflow for the ITSD project for improvement processes for screens, workflow procedures and reports of applications as per business requirements.
+	•	Installed JIRA Behaviour plugin, which simply defines how field behaves with the issue in the project.
+	•	Installed JIRA Suite utilities plugin that provides additional workflow features such as conditions,
+	•	validator and post-functions.
+	•	Created a JIRA workflow, apply the condition, validators, and post-function in the transition to represent the business requirement process.
+	•	Ensure JIRA capture add-on and configure JIRA capture tool for exploratory testing, easy creation of issue with browser extension by pre-filling templates.
+	•	Provided technical expertise for JIRA Agile and have created and configured Scrum and Kanban boards.
+	•	Strong working knowledge of JIRA service desk setup and configuration of customized intuitive interface via customer portal and customized: queues, SLAs and reports.
+	•	Upgraded JIRA Service desk to 3.x and utilized new features such as agents, customer portal signups with JIRA accounts, internal comments and collaborators as well as grouping of multiple portals and requests.
+	•	Used eazyBI to analyse JIRA issues by standard and custom issue fields, identify trends and top/bottom performers.
+	•	Create pivot table reports, visualize your data with many chart types, and publish eazyBI reports as gadgets on JIRA dashboards.
+	•	In Fisheye connected it up to the mercurial repository on Bitbucket for overview of source code and setup Crucible for code review.
+	•	Integrated Fisheye/crucible with JIRA and bamboo for the tracking of the issue and continuous integration.
+	•	Installed Atlassian Git repository management solution, Stash in enterprises environment and setup repositories.
+	•	Used python's urllib and JSON packages to run request and then parse results.
+	•	Configured Bamboo for Continuous Integration by setting up automatic polling of repository for new code changes and automating builds based on it.
+	•	Setup Deployment projects in Bamboo and created various environments like Integration (automatic deployment) and QA/Production (single click deployment).
+	•	Installed and setup the crowd for centralized identity management which enables users to login once and give access to multiple applications.
+	•	Confluence configuration, setup and administration tasks like: managing users, groups, add-ons, plugins, macros and templates.
+	•	Deployed various web applications to Tomcat Server.
+	•	Installed and setup Nexus Repository Management system and created the repository.
+	•	Installed the continuous Integration tool Jenkins and configured jobs for building deploying J2EE and
+	•	Maven based web application in development, staging and production environment.
+	•	Familiar with file transfer tools such as ftp, SCP, wget and rsync.
+	•	Responsible for working a queue of JIRA tickets to address system issues, user requests, etc. on a daily basis.
+	•	Configured two factor authentication for SSH logins.
+	•	Performed basic Linux system administration tasks such as installation of software, package managers and analyzing system logs.
+	•	Implemented JIRA and helped teams to move from Rally to JIRA
+	•	Environment: Jira 7.x, Confluence 3.x, Windows, MS SQL, Groovy Script, Python
+Migration of Projects: End to end migration from one data center to another,  ServiceNow to JIRA, Rally to JIRA.
+Notable Plugins:  JSU, JMWE, ScriptRunner, NFeed, Delegated Project Creator, qTest, SAML SSO, Tempo.
+Server, Windows.
+
+Knoah Solutions, India.
+Sep 2011 – Dec 2012                                                                               
+Role: Build and Release Engineer
+Status: Full Time
+
+	•	Oversee internal and external build, packaging, and release projects.
+	•	Improve productivity by designing  &  developing full-featured build systems.
+	•	Maintain and implement tools and scripts that enable efficient,  flexible builds.
+	•	Documentation of detailed build configuration, Build procedures and change history for releases.
+	•	Resolved build and release dependencies in collaboration with other departments.
+	•	Outlined build and deployment procedures in consultation with developers.
+	•	Examined and executed application-specific deploy processes.
+	•	Maintained the repository of configuration items of all projects.
+	•	Improved designing and developing processes through source code control system.
+	•	Assisted in build automation and mobile technologies.
+	•	Perform testing and quality assurance of software products.
+	•	Provide support to development tools such as SCM  (Perforce)  &  Defect Tracking (JIRA)
+Environment:  MS Build, Jenkins, Java/JEE, .net, Shell Scripts, XML, Ruby, GIT, Windows2008/2012, SQL Server, Goldengate, JIRA, nexus.

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KarriGroup | Resume Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Sora:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="background-glow glow-left" aria-hidden="true"></div>
+    <div class="background-glow glow-right" aria-hidden="true"></div>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">karrigroup.com</p>
+        <h1>Talk to Vinod's Resume</h1>
+        <p class="subtitle">
+          Ask about experience, skills, tools, education, and recent projects.
+        </p>
+      </section>
+
+      <section class="chat-card">
+        <div class="chat-header">
+          <h2>Resume Assistant</h2>
+          <span id="status-pill" class="status-pill">Checking...</span>
+        </div>
+
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <form id="chat-form" class="composer">
+          <label class="sr-only" for="chat-input">Ask a question</label>
+          <textarea
+            id="chat-input"
+            rows="2"
+            placeholder="Example: What Atlassian tools has Vinod used recently?"
+            required
+          ></textarea>
+          <button id="send-button" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
