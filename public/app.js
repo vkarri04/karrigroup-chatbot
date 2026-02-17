@@ -3,6 +3,23 @@ const formEl = document.getElementById("chat-form");
 const inputEl = document.getElementById("chat-input");
 const sendButtonEl = document.getElementById("send-button");
 const statusPillEl = document.getElementById("status-pill");
+const chatCardEl = document.getElementById("chat-card");
+const chatLauncherEl = document.getElementById("chat-launcher");
+const closeChatEl = document.getElementById("close-chat");
+
+// Toggle Chat logic
+chatLauncherEl.addEventListener("click", () => {
+  chatCardEl.classList.remove("hidden");
+  chatLauncherEl.classList.add("hidden");
+
+  // Wait for animation frame then focus
+  setTimeout(() => inputEl.focus(), 100);
+});
+
+closeChatEl.addEventListener("click", () => {
+  chatCardEl.classList.add("hidden");
+  chatLauncherEl.classList.remove("hidden");
+});
 
 const history = [];
 
@@ -95,6 +112,7 @@ inputEl.addEventListener("keydown", async (event) => {
 
 addBubble(
   "assistant",
-  "Hi, I can answer questions about Vinod's background, technical skills, and project experience from the resume."
+  "Hi! I can tell you about Vinod's experience at top companies, the key projects he's delivered, and the value he brings to engineering teams. What would you like to know?"
 );
 checkHealth();
+inputEl.focus();

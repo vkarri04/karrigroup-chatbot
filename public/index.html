@@ -1,50 +1,141 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>KarriGroup | Resume Chatbot</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Sora:wght@400;600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="/style.css" />
-  </head>
-  <body>
-    <div class="background-glow glow-left" aria-hidden="true"></div>
-    <div class="background-glow glow-right" aria-hidden="true"></div>
-    <main class="shell">
-      <section class="hero">
-        <p class="eyebrow">karrigroup.com</p>
-        <h1>Talk to Vinod's Resume</h1>
-        <p class="subtitle">
-          Ask about experience, skills, tools, education, and recent projects.
-        </p>
-      </section>
 
-      <section class="chat-card">
-        <div class="chat-header">
-          <h2>Resume Assistant</h2>
-          <span id="status-pill" class="status-pill">Checking...</span>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KarriGroup | Resume Chatbot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Cinzel:wght@400;600;700&family=Sora:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+  <div class="background-glow glow-left" aria-hidden="true"></div>
+  <div class="background-glow glow-right" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-left">
+      <img src="/logo.png" alt="Karri Group" class="nav-logo" />
+    </div>
+    <nav class="header-right">
+      <ul class="nav-links">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+      </ul>
+      <div class="contact-wrapper">
+        <button class="contact-btn">
+          Contact <span class="kbd">C</span>
+        </button>
+        <div class="contact-tooltip">
+          <div class="contact-detail">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>vkarri04@gmail.com</span>
+          </div>
+          <div class="contact-detail">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            <span>702-496-8069</span>
+          </div>
         </div>
+      </div>
+    </nav>
+  </header>
 
-        <div id="messages" class="messages" aria-live="polite"></div>
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Ignite your digital transformation with intelligent solutions</h1>
+        <p class="subtitle">
+          Partner with Vinod to enhance engineering agility, optimize delivery, and secure a competitive advantage
+          through expert technical leadership.
+        </p>
+      </div>
+      <div class="hero-visual">
+        <img src="/hero-3d.png" alt="Abstract 3D Golden Shapes" />
+      </div>
+    </section>
 
-        <form id="chat-form" class="composer">
-          <label class="sr-only" for="chat-input">Ask a question</label>
-          <textarea
-            id="chat-input"
-            rows="2"
-            placeholder="Example: What Atlassian tools has Vinod used recently?"
-            required
-          ></textarea>
-          <button id="send-button" type="submit">Send</button>
-        </form>
-      </section>
-    </main>
+    <section class="highlights">
+      <div class="card" id="experience">
+        <span class="card-eyebrow">Experience</span>
+        <h3>Top-Tier Technical Leadership</h3>
+        <p>
+          Driving innovation at industry giants like Apple and Kaiser Permanente with scalable, high-performance
+          architectures.
+        </p>
+        <a href="#" class="btn-gold">View Resume</a>
+      </div>
 
-    <script src="/app.js"></script>
-  </body>
+      <div class="card" id="projects">
+        <span class="card-eyebrow">Projects</span>
+        <h3>High Impact Delivery</h3>
+        <p>
+          Delivering complex full-stack solutions, from healthcare platforms to enterprise-grade tools.
+        </p>
+        <a href="#" class="btn-gold">See Projects</a>
+      </div>
+
+      <div class="card" id="skills">
+        <span class="card-eyebrow">Expertise</span>
+        <h3>Full Stack Mastery</h3>
+        <p>
+          Proficient in React, Node.js, Cloud Infrastructure, and AI integration for modern web applications.
+        </p>
+        <a href="#" class="btn-gold">Explore Skills</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Vinodkumar Reddy Karri</p>
+  </footer>
+
+  <!-- Chat Widget -->
+  <button id="chat-launcher" class="chat-launcher" aria-label="Open Chat">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+    </svg>
+  </button>
+
+  <section id="chat-card" class="chat-card hidden">
+    <div class="chat-header">
+      <h2>Resume Assistant</h2>
+      <div class="header-controls">
+        <span id="status-pill" class="status-pill">Checking...</span>
+        <button id="close-chat" class="icon-btn" aria-label="Close Chat">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="messages" class="messages" aria-live="polite"></div>
+
+    <form id="chat-form" class="composer">
+      <label class="sr-only" for="chat-input">Ask a question</label>
+      <textarea id="chat-input" rows="2" placeholder="Example: What are Vinod's key skills?" required></textarea>
+      <button id="send-button" type="submit">Send</button>
+    </form>
+  </section>
+
+  <script src="/app.js"></script>
+</body>
+
 </html>
