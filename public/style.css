@@ -617,11 +617,39 @@ body {
   pointer-events: none;
 }
 
-.contact-wrapper:hover .contact-tooltip {
+.contact-wrapper:hover .contact-tooltip,
+.contact-wrapper.open .contact-tooltip {
   visibility: visible;
   opacity: 1;
   transform: translateY(0);
   pointer-events: auto;
+}
+
+.nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--text);
+  cursor: pointer;
+  position: relative;
+  z-index: 110;
+}
+
+.nav-toggle .icon-close {
+  display: none;
+}
+
+.nav-toggle.open .icon-menu {
+  display: none;
+}
+
+.nav-toggle.open .icon-close {
+  display: block;
 }
 
 .contact-detail {
@@ -915,11 +943,94 @@ body {
   .subtitle {
     margin: 0 auto;
   }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .header-right {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background: var(--panel);
+    border-bottom: 1px solid var(--panel-border);
+    box-shadow: 0 12px 24px rgba(24, 24, 24, 0.08);
+    padding: 0.5rem 1.5rem 1.5rem;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transition: max-height 0.25s ease, opacity 0.2s ease, visibility 0.25s;
+  }
+
+  .header-right.open {
+    max-height: 480px;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+  }
+
+  .nav-links li {
+    border-bottom: 1px solid var(--panel-border);
+  }
+
+  .nav-links li:last-child {
+    border-bottom: none;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 0.9rem 0.1rem;
+    font-size: 1rem;
+  }
+
+  .contact-wrapper {
+    width: 100%;
+    margin-top: 0.75rem;
+  }
+
+  .contact-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .contact-tooltip {
+    position: static;
+    width: 100%;
+    margin-top: 0.75rem;
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+    display: none;
+    box-shadow: none;
+  }
+
+  .contact-wrapper.open .contact-tooltip {
+    display: block;
+  }
 }
 
 @media (max-width: 700px) {
   .shell {
     padding: 1rem 0.6rem 1.2rem;
+  }
+
+  .site-header {
+    padding: 0.85rem 1rem;
+  }
+
+  .brand-name {
+    font-size: 0.98rem;
   }
 
   .messages {
@@ -929,5 +1040,35 @@ body {
 
   .bubble {
     max-width: 92%;
+  }
+
+  .app-card.featured,
+  .cta-card {
+    padding: 1.5rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+
+  .highlights {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .chat-card {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    width: auto;
+    max-width: none;
+    height: min(600px, calc(100vh - 2rem));
+    max-height: calc(100vh - 2rem);
+  }
+
+  .chat-launcher {
+    bottom: 1.25rem;
+    right: 1.25rem;
   }
 }
