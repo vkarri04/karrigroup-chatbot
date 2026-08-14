@@ -58,6 +58,20 @@ Edit `data/company.txt` as the company evolves (new products, launch status, con
 chatbot only answers using what's in that file, so keep it accurate and avoid claims (product names,
 pricing, customer counts) that aren't true yet.
 
+## Security and privacy
+
+- `helmet` sets security headers, including a Content-Security-Policy restricted to this site's own
+  assets plus Google Fonts.
+- `express-rate-limit` caps `/api/chat` at 20 requests/minute per IP.
+- Chat messages are capped at 2,000 characters and are not persisted server-side — they're forwarded to
+  OpenAI to generate a reply and otherwise discarded after the request.
+- Set `NODE_ENV=production` on your host so the server redirects HTTP to HTTPS and sends
+  `Strict-Transport-Security`.
+- `public/privacy.html` and `public/terms.html` are the site's Privacy Policy and Terms of Service.
+  They describe this project's actual data practices; review them (ideally with a lawyer) before
+  relying on them for GDPR/CCPA or other compliance needs, and update them as the product and data
+  practices change.
+
 ## Deploy and connect `karrigroup.com`
 
 Any Node-friendly host works (Render, Railway, Fly.io, etc). The fastest path:
@@ -66,7 +80,7 @@ Any Node-friendly host works (Render, Railway, Fly.io, etc). The fastest path:
 2. Create a new web service on your hosting platform from that repo.
 3. Build command: `npm install`
 4. Start command: `npm start`
-5. Add environment variable `OPENAI_API_KEY`.
+5. Add environment variables `OPENAI_API_KEY` and `NODE_ENV=production`.
 6. In host dashboard, add custom domain `karrigroup.com`.
 7. Update DNS where you bought the domain:
    - Add the `A` or `CNAME` records provided by your host.
