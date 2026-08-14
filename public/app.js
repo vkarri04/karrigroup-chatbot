@@ -112,7 +112,7 @@ inputEl.addEventListener("keydown", async (event) => {
 
 addBubble(
   "assistant",
-  "Hi! I can tell you about Karri Group, the Atlassian apps we're building, and how to get in touch or request early access. What would you like to know?"
+  "Hi! I can tell you about Karri Group, External Viewer for Jira, our roadmap, and how to request early access. What would you like to know?"
 );
 checkHealth();
 inputEl.focus();
