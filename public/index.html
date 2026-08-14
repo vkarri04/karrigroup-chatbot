@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KarriGroup | Resume Chatbot</title>
+  <title>Karri Group | Apps for the Atlassian Ecosystem</title>
+  <meta name="description" content="Karri Group builds apps and integrations for Jira, Confluence, Jira Service Management, Bitbucket, and Trello." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -23,9 +24,9 @@
     </div>
     <nav class="header-right">
       <ul class="nav-links">
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#focus">What We Build</a></li>
+        <li><a href="#early-access">Early Access</a></li>
       </ul>
       <div class="contact-wrapper">
         <button class="contact-btn">
@@ -38,16 +39,7 @@
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
               <polyline points="22,6 12,13 2,6"></polyline>
             </svg>
-            <span>vkarri04@gmail.com</span>
-          </div>
-          <div class="contact-detail">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path
-                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-              </path>
-            </svg>
-            <span>702-496-8069</span>
+            <span>support@karrigroup.com</span>
           </div>
         </div>
       </div>
@@ -57,10 +49,11 @@
   <main class="shell">
     <section class="hero">
       <div class="hero-content">
-        <h1>Ignite your digital transformation with intelligent solutions</h1>
+        <span class="eyebrow">Pre-launch &middot; Atlassian ecosystem</span>
+        <h1>Focused apps for Jira, Confluence, and beyond</h1>
         <p class="subtitle">
-          Partner with Vinod to enhance engineering agility, optimize delivery, and secure a competitive advantage
-          through expert technical leadership.
+          Karri Group builds apps and integrations for the Atlassian ecosystem — Jira, Confluence, Jira Service
+          Management, Bitbucket, and Trello — designed to remove friction from real team workflows, not add to it.
         </p>
       </div>
       <div class="hero-visual">
@@ -68,39 +61,39 @@
       </div>
     </section>
 
-    <section class="highlights">
-      <div class="card" id="experience">
-        <span class="card-eyebrow">Experience</span>
-        <h3>Top-Tier Technical Leadership</h3>
+    <section class="highlights" id="about">
+      <div class="card">
+        <span class="card-eyebrow">About</span>
+        <h3>Building for Atlassian, from day one</h3>
         <p>
-          Driving innovation at industry giants like Apple and Kaiser Permanente with scalable, high-performance
-          architectures.
+          We're a vendor focused entirely on the Atlassian ecosystem, currently building our first apps ahead of
+          an Atlassian Marketplace launch.
         </p>
-        <a href="#" class="btn-gold">View Resume</a>
       </div>
 
-      <div class="card" id="projects">
-        <span class="card-eyebrow">Projects</span>
-        <h3>High Impact Delivery</h3>
+      <div class="card" id="focus">
+        <span class="card-eyebrow">What We Build</span>
+        <h3>Automation, reporting, and admin tooling</h3>
         <p>
-          Delivering complex full-stack solutions, from healthcare platforms to enterprise-grade tools.
+          Workflow automation, clearer reporting and analytics, and admin/governance tools for Jira, Confluence,
+          and Jira Service Management — plus integrations to the tools teams already use.
         </p>
-        <a href="#" class="btn-gold">See Projects</a>
       </div>
 
-      <div class="card" id="skills">
-        <span class="card-eyebrow">Expertise</span>
-        <h3>Full Stack Mastery</h3>
+      <div class="card" id="early-access">
+        <span class="card-eyebrow">Early Access</span>
+        <h3>Help shape what we build</h3>
         <p>
-          Proficient in React, Node.js, Cloud Infrastructure, and AI integration for modern web applications.
+          We're talking to Atlassian admins and Jira/Confluence power users about the problems worth solving first.
+          Reach out to share feedback or get early access as apps near release.
         </p>
-        <a href="#" class="btn-gold">Explore Skills</a>
+        <a href="mailto:support@karrigroup.com" class="btn-gold">Get in Touch</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 Vinodkumar Reddy Karri</p>
+    <p>&copy; 2026 Karri Group</p>
   </footer>
 
   <!-- Chat Widget -->
@@ -113,7 +106,7 @@
 
   <section id="chat-card" class="chat-card hidden">
     <div class="chat-header">
-      <h2>Resume Assistant</h2>
+      <h2>Karri Group Assistant</h2>
       <div class="header-controls">
         <span id="status-pill" class="status-pill">Checking...</span>
         <button id="close-chat" class="icon-btn" aria-label="Close Chat">
@@ -130,7 +123,7 @@
 
     <form id="chat-form" class="composer">
       <label class="sr-only" for="chat-input">Ask a question</label>
-      <textarea id="chat-input" rows="2" placeholder="Example: What are Vinod's key skills?" required></textarea>
+      <textarea id="chat-input" rows="2" placeholder="Example: What Atlassian products do you build for?" required></textarea>
       <button id="send-button" type="submit">Send</button>
     </form>
   </section>
