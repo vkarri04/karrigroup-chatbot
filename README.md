@@ -1,19 +1,22 @@
-# KarriGroup Resume Chatbot
+# Karri Group Website
 
-This project creates a website chatbot for `karrigroup.com` that answers questions based on Vinod's resume.
+This project is the `karrigroup.com` marketing site: a pre-launch vendor site for Karri Group, a company
+building apps and integrations for the Atlassian ecosystem (Jira, Confluence, Jira Service Management,
+Bitbucket, Trello). It includes a support chatbot that answers visitor questions grounded on company
+information.
 
 ## What it does
 
-- Loads resume content from `data/resume.txt`
-- Sends resume + conversation context to OpenAI for end-to-end NLP
+- Loads company info from `data/company.txt`
+- Sends that info + conversation context to OpenAI for end-to-end NLP
 - Uses a faster default model (`gpt-4.1-nano`) for lower latency
-- Provides a responsive web chat interface
+- Provides a responsive marketing site with an embedded chat widget
 
 ## Project structure
 
 - `server.js`: Express server + OpenAI chat endpoint
-- `data/resume.txt`: Resume knowledge source
-- `public/index.html`: Chat UI
+- `data/company.txt`: Company knowledge source for the chatbot
+- `public/index.html`: Site + chat UI
 - `public/style.css`: Visual theme
 - `public/app.js`: Frontend chat logic
 
@@ -49,13 +52,11 @@ npm run dev
 
 `http://localhost:3000`
 
-## Update resume source
+## Update company info
 
-If your resume changes, re-extract the DOCX into `data/resume.txt`:
-
-```bash
-textutil -convert txt -stdout "/Users/vinod/Downloads/Vinod_Resume_halvik (1).docx" > data/resume.txt
-```
+Edit `data/company.txt` as the company evolves (new products, launch status, contact details). The
+chatbot only answers using what's in that file, so keep it accurate and avoid claims (product names,
+pricing, customer counts) that aren't true yet.
 
 ## Deploy and connect `karrigroup.com`
 
@@ -71,4 +72,4 @@ Any Node-friendly host works (Render, Railway, Fly.io, etc). The fastest path:
    - Add the `A` or `CNAME` records provided by your host.
    - Add `www` as a CNAME to the same target if you want `www.karrigroup.com`.
 
-After DNS propagation, your domain will serve this chatbot site.
+After DNS propagation, your domain will serve this site.

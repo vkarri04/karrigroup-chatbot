@@ -1,8 +1,8 @@
 {
-  "name": "karrigroup-resume-chatbot",
+  "name": "karrigroup-website",
   "version": "1.0.0",
   "private": true,
-  "description": "Website chatbot grounded on Vinod's resume",
+  "description": "Karri Group marketing site with a support chatbot for Atlassian ecosystem apps",
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js"

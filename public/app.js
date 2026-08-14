@@ -47,7 +47,7 @@ async function checkHealth() {
       setStatus("No API key", "warn");
       addBubble(
         "system",
-        "OPENAI_API_KEY is not configured yet. The bot will still show resume snippets, but full AI answers need the key."
+        "OPENAI_API_KEY is not configured yet. Add it to .env and restart the server to enable full AI answers."
       );
       return;
     }
@@ -112,7 +112,7 @@ inputEl.addEventListener("keydown", async (event) => {
 
 addBubble(
   "assistant",
-  "Hi! I can tell you about Vinod's experience at top companies, the key projects he's delivered, and the value he brings to engineering teams. What would you like to know?"
+  "Hi! I can tell you about Karri Group, External Viewer for Jira, our roadmap, and how to request early access. What would you like to know?"
 );
 checkHealth();
 inputEl.focus();

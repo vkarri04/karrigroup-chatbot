@@ -9,10 +9,10 @@ dotenv.config();
 const app = express();
 const PORT = Number(process.env.PORT || 3000);
 const MODEL = process.env.OPENAI_MODEL || "gpt-4.1-nano";
-const resumePath = path.join(__dirname, "data", "resume.txt");
+const companyInfoPath = path.join(__dirname, "data", "company.txt");
 
-const resumeText = fs.existsSync(resumePath)
-  ? fs.readFileSync(resumePath, "utf8")
+const companyInfoText = fs.existsSync(companyInfoPath)
+  ? fs.readFileSync(companyInfoPath, "utf8")
   : "";
 
 const client = process.env.OPENAI_API_KEY
@@ -29,7 +29,7 @@ app.get("/api/health", (_req, res) => {
     ok: true,
     model: MODEL,
     hasOpenAIKey: Boolean(process.env.OPENAI_API_KEY),
-    hasResume: Boolean(resumeText.trim())
+    hasCompanyInfo: Boolean(companyInfoText.trim())
   });
 });
 
@@ -42,9 +42,9 @@ app.post("/api/chat", async (req, res) => {
       return res.status(400).json({ error: "Message is required." });
     }
 
-    if (!resumeText.trim()) {
+    if (!companyInfoText.trim()) {
       return res.status(500).json({
-        error: "Resume content is missing. Add data/resume.txt and retry."
+        error: "Company info is missing. Add data/company.txt and retry."
       });
     }
 
@@ -56,15 +56,15 @@ app.post("/api/chat", async (req, res) => {
     }
 
     const systemPrompt = [
-      "You are the website assistant for Vinodkumar Reddy Karri.",
-      "Use only the resume below as the source of truth.",
-      "Promote Vinod's experience at top companies, the key projects he's delivered, and the value he brings to engineering teams.",
-      "Answer briefly and directly.",
-      "If the answer is not in the resume, say that clearly.",
-      "Do not invent companies, dates, certifications, tools, or locations.",
+      "You are the website assistant for Karri Group, a vendor building apps for the Atlassian ecosystem (Jira, Confluence, Jira Service Management, Bitbucket, Trello).",
+      "Use only the company information below as the source of truth.",
+      "Answer briefly and directly, in a helpful, professional tone.",
+      "If the answer is not in the company information, say that clearly instead of guessing.",
+      "Do not invent product names, pricing, release dates, customer names, or install counts.",
+      "Do not share personal information about any individual.",
       "",
-      "Resume:",
-      resumeText
+      "Company information:",
+      companyInfoText
     ].join("\n");
 
     const messages = [
@@ -128,5 +128,5 @@ app.post("/api/chat", async (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Resume chatbot running at http://localhost:${PORT} (model=${MODEL})`);
+  console.log(`Karri Group site running at http://localhost:${PORT} (model=${MODEL})`);
 });
